@@ -1,0 +1,343 @@
+{
+  "weights": "yolo11m.pt",
+  "size": 1280,
+  "half": "second",
+  "frames": 2659,
+  "trackers": {
+    "ours": {
+      "HOTA": 50.13,
+      "DetA": 46.29,
+      "AssA": 55.11,
+      "MOTA": 45.89,
+      "IDF1": 58.73,
+      "IDSW": 250,
+      "sequences": {
+        "MOT17-02-FRCNN": {
+          "HOTA": 35.95,
+          "DetA": 35.53,
+          "AssA": 36.78,
+          "MOTA": 37.74,
+          "IDF1": 43.67,
+          "IDSW": 72
+        },
+        "MOT17-04-FRCNN": {
+          "HOTA": 54.62,
+          "DetA": 47.74,
+          "AssA": 63.41,
+          "MOTA": 46.1,
+          "IDF1": 61.55,
+          "IDSW": 31
+        },
+        "MOT17-05-FRCNN": {
+          "HOTA": 45.44,
+          "DetA": 44.77,
+          "AssA": 46.68,
+          "MOTA": 38.89,
+          "IDF1": 56.85,
+          "IDSW": 53
+        },
+        "MOT17-09-FRCNN": {
+          "HOTA": 50.68,
+          "DetA": 54.09,
+          "AssA": 48.03,
+          "MOTA": 55.84,
+          "IDF1": 60.86,
+          "IDSW": 21
+        },
+        "MOT17-10-FRCNN": {
+          "HOTA": 51.6,
+          "DetA": 51.17,
+          "AssA": 52.59,
+          "MOTA": 55.97,
+          "IDF1": 66.38,
+          "IDSW": 44
+        },
+        "MOT17-11-FRCNN": {
+          "HOTA": 47.17,
+          "DetA": 47.16,
+          "AssA": 47.45,
+          "MOTA": 35.76,
+          "IDF1": 52.3,
+          "IDSW": 17
+        },
+        "MOT17-13-FRCNN": {
+          "HOTA": 55.46,
+          "DetA": 52.78,
+          "AssA": 58.7,
+          "MOTA": 63.62,
+          "IDF1": 73.55,
+          "IDSW": 12
+        }
+      },
+      "ms_per_frame": 5.14
+    },
+    "ours, no camera motion": {
+      "HOTA": 49.37,
+      "DetA": 45.91,
+      "AssA": 53.98,
+      "MOTA": 45.85,
+      "IDF1": 57.48,
+      "IDSW": 313,
+      "sequences": {
+        "MOT17-02-FRCNN": {
+          "HOTA": 36.31,
+          "DetA": 35.48,
+          "AssA": 37.57,
+          "MOTA": 37.82,
+          "IDF1": 44.6,
+          "IDSW": 75
+        },
+        "MOT17-04-FRCNN": {
+          "HOTA": 54.61,
+          "DetA": 47.74,
+          "AssA": 63.41,
+          "MOTA": 46.03,
+          "IDF1": 61.52,
+          "IDSW": 31
+        },
+        "MOT17-05-FRCNN": {
+          "HOTA": 44.25,
+          "DetA": 44.02,
+          "AssA": 44.94,
+          "MOTA": 38.21,
+          "IDF1": 55.23,
+          "IDSW": 55
+        },
+        "MOT17-09-FRCNN": {
+          "HOTA": 50.63,
+          "DetA": 54.09,
+          "AssA": 47.94,
+          "MOTA": 55.84,
+          "IDF1": 60.86,
+          "IDSW": 21
+        },
+        "MOT17-10-FRCNN": {
+          "HOTA": 47.92,
+          "DetA": 50.01,
+          "AssA": 46.56,
+          "MOTA": 55.28,
+          "IDF1": 57.71,
+          "IDSW": 81
+        },
+        "MOT17-11-FRCNN": {
+          "HOTA": 49.94,
+          "DetA": 49.27,
+          "AssA": 50.9,
+          "MOTA": 43.21,
+          "IDF1": 56.91,
+          "IDSW": 20
+        },
+        "MOT17-13-FRCNN": {
+          "HOTA": 46.25,
+          "DetA": 46.11,
+          "AssA": 47.01,
+          "MOTA": 54.68,
+          "IDF1": 62.25,
+          "IDSW": 30
+        }
+      },
+      "ms_per_frame": 0.49
+    },
+    "ours, no second match": {
+      "HOTA": 49.99,
+      "DetA": 45.13,
+      "AssA": 56.09,
+      "MOTA": 46.11,
+      "IDF1": 59.18,
+      "IDSW": 228,
+      "sequences": {
+        "MOT17-02-FRCNN": {
+          "HOTA": 36.2,
+          "DetA": 34.51,
+          "AssA": 38.31,
+          "MOTA": 37.33,
+          "IDF1": 44.65,
+          "IDSW": 62
+        },
+        "MOT17-04-FRCNN": {
+          "HOTA": 54.22,
+          "DetA": 45.46,
+          "AssA": 65.3,
+          "MOTA": 45.45,
+          "IDF1": 61.63,
+          "IDSW": 37
+        },
+        "MOT17-05-FRCNN": {
+          "HOTA": 45.16,
+          "DetA": 44.97,
+          "AssA": 45.92,
+          "MOTA": 41.15,
+          "IDF1": 57.35,
+          "IDSW": 50
+        },
+        "MOT17-09-FRCNN": {
+          "HOTA": 52.08,
+          "DetA": 55.37,
+          "AssA": 49.46,
+          "MOTA": 59.82,
+          "IDF1": 64.37,
+          "IDSW": 22
+        },
+        "MOT17-10-FRCNN": {
+          "HOTA": 51.17,
+          "DetA": 50.29,
+          "AssA": 52.57,
+          "MOTA": 55.99,
+          "IDF1": 66.28,
+          "IDSW": 28
+        },
+        "MOT17-11-FRCNN": {
+          "HOTA": 48.15,
+          "DetA": 48.28,
+          "AssA": 48.27,
+          "MOTA": 39.5,
+          "IDF1": 53.18,
+          "IDSW": 17
+        },
+        "MOT17-13-FRCNN": {
+          "HOTA": 54.34,
+          "DetA": 51.63,
+          "AssA": 57.59,
+          "MOTA": 62.24,
+          "IDF1": 72.72,
+          "IDSW": 12
+        }
+      },
+      "ms_per_frame": 4.9
+    },
+    "ByteTrack": {
+      "HOTA": 49.12,
+      "DetA": 45.24,
+      "AssA": 54.39,
+      "MOTA": 45.02,
+      "IDF1": 57.07,
+      "IDSW": 310,
+      "sequences": {
+        "MOT17-02-FRCNN": {
+          "HOTA": 38.57,
+          "DetA": 34.81,
+          "AssA": 43.18,
+          "MOTA": 37.46,
+          "IDF1": 47.33,
+          "IDSW": 71
+        },
+        "MOT17-04-FRCNN": {
+          "HOTA": 53.93,
+          "DetA": 47.22,
+          "AssA": 62.58,
+          "MOTA": 45.01,
+          "IDF1": 60.25,
+          "IDSW": 33
+        },
+        "MOT17-05-FRCNN": {
+          "HOTA": 42.78,
+          "DetA": 43.22,
+          "AssA": 42.87,
+          "MOTA": 35.33,
+          "IDF1": 53.08,
+          "IDSW": 51
+        },
+        "MOT17-09-FRCNN": {
+          "HOTA": 49.46,
+          "DetA": 53.44,
+          "AssA": 46.39,
+          "MOTA": 57.43,
+          "IDF1": 59.73,
+          "IDSW": 22
+        },
+        "MOT17-10-FRCNN": {
+          "HOTA": 47.9,
+          "DetA": 49.91,
+          "AssA": 46.67,
+          "MOTA": 54.78,
+          "IDF1": 57.2,
+          "IDSW": 85
+        },
+        "MOT17-11-FRCNN": {
+          "HOTA": 49.06,
+          "DetA": 48.15,
+          "AssA": 50.33,
+          "MOTA": 42.59,
+          "IDF1": 56.92,
+          "IDSW": 19
+        },
+        "MOT17-13-FRCNN": {
+          "HOTA": 45.99,
+          "DetA": 44.34,
+          "AssA": 48.32,
+          "MOTA": 52.94,
+          "IDF1": 61.85,
+          "IDSW": 29
+        }
+      },
+      "ms_per_frame": 1.05
+    },
+    "BoT-SORT": {
+      "HOTA": 50.33,
+      "DetA": 46.32,
+      "AssA": 55.54,
+      "MOTA": 45.9,
+      "IDF1": 59.21,
+      "IDSW": 242,
+      "sequences": {
+        "MOT17-02-FRCNN": {
+          "HOTA": 37.4,
+          "DetA": 35.45,
+          "AssA": 40.04,
+          "MOTA": 37.58,
+          "IDF1": 45.02,
+          "IDSW": 71
+        },
+        "MOT17-04-FRCNN": {
+          "HOTA": 54.56,
+          "DetA": 47.8,
+          "AssA": 63.19,
+          "MOTA": 46.19,
+          "IDF1": 61.52,
+          "IDSW": 32
+        },
+        "MOT17-05-FRCNN": {
+          "HOTA": 44.58,
+          "DetA": 44.72,
+          "AssA": 45.03,
+          "MOTA": 38.51,
+          "IDF1": 55.71,
+          "IDSW": 54
+        },
+        "MOT17-09-FRCNN": {
+          "HOTA": 50.76,
+          "DetA": 54.09,
+          "AssA": 48.13,
+          "MOTA": 56.12,
+          "IDF1": 61.53,
+          "IDSW": 20
+        },
+        "MOT17-10-FRCNN": {
+          "HOTA": 52.45,
+          "DetA": 51.22,
+          "AssA": 54.25,
+          "MOTA": 55.95,
+          "IDF1": 68.72,
+          "IDSW": 35
+        },
+        "MOT17-11-FRCNN": {
+          "HOTA": 47.17,
+          "DetA": 47.18,
+          "AssA": 47.42,
+          "MOTA": 35.92,
+          "IDF1": 52.33,
+          "IDSW": 17
+        },
+        "MOT17-13-FRCNN": {
+          "HOTA": 55.36,
+          "DetA": 53.0,
+          "AssA": 58.22,
+          "MOTA": 63.65,
+          "IDF1": 74.13,
+          "IDSW": 13
+        }
+      },
+      "ms_per_frame": 8.94
+    }
+  }
+}
